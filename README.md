@@ -2,29 +2,38 @@
 
 ### React Native Developer | 3+ Years Experience
 
-I'm a **React Native Developer** with **3+ years of experience** building and maintaining cross-platform mobile applications for **iOS and Android**.
+I'm a **React Native Developer with 3+ years of experience** building and maintaining cross-platform mobile applications for **iOS and Android**.
 
-I work primarily with **React Native, JavaScript, TypeScript, Redux Toolkit, REST APIs, and native mobile integrations**, with additional experience in **real-time communication using WebRTC and Mediasoup**.
+My primary focus is **React Native, JavaScript, TypeScript, REST APIs, state management, native mobile integrations, performance optimization, and real-time communication using WebRTC and Mediasoup**.
 
-I enjoy building reliable, maintainable mobile applications and solving real-world engineering problems across different domains.
+I enjoy building clean, reliable, maintainable mobile applications and solving real-world engineering problems.
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-* 📱 React Native Developer focused on iOS & Android applications
-* 💼 3+ years of professional experience
-* ⚛️ Strong focus on React Native development
-* 🔄 Experience with REST APIs and state management
-* 📡 Experience with WebRTC and Mediasoup for real-time communication
-* 🧩 Experience integrating native mobile capabilities
-* 🧪 Experience with testing, debugging, and production issue resolution
-* 🚀 Experience with mobile application build and release workflows
-* 🤝 Comfortable working in Agile and cross-functional development teams
+* 📱 React Native Developer focused on **iOS & Android**
+* 💼 3+ years of professional mobile development experience
+* ⚛️ React Native development and reusable component architecture
+* 🟦 JavaScript & TypeScript
+* 🔄 REST API integration and state management
+* 📡 Real-time communication with **WebRTC & Mediasoup**
+* 🧩 Native mobile feature integration
+* ⚡ Performance optimization and production debugging
+* 🧪 Testing and application quality
+* 🚀 Android & iOS build and release workflows
+* 🤝 Agile and cross-functional development experience
+
+> Professional project source code and proprietary company information are not published on this profile.
 
 ---
 
 ## 🛠️ Tech Stack
+
+### Languages
+
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge\&logo=typescript\&logoColor=white)
 
 ### Mobile Development
 
@@ -32,32 +41,60 @@ I enjoy building reliable, maintainable mobile applications and solving real-wor
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge\&logo=apple\&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge\&logo=android\&logoColor=white)
 
-### Languages
-
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge\&logo=typescript\&logoColor=white)
-
-### State Management & UI
+### State Management
 
 ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-593D88?style=for-the-badge\&logo=redux\&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge)
+
+Also:
+
+* Context API
+* Redux Persist
+
+### Navigation & UI
+
 ![React Navigation](https://img.shields.io/badge/React_Navigation-6B52AE?style=for-the-badge)
 
-### APIs & Storage
+* React Native Reanimated
 
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
+### APIs & Networking
+
 ![Axios](https://img.shields.io/badge/Axios-671DDF?style=for-the-badge)
-![MMKV](https://img.shields.io/badge/MMKV-111111?style=for-the-badge)
+
+* REST APIs
+* Fetch API
+
+### Storage & Security
+
+* MMKV
+* AsyncStorage
+* Secure Storage
+* Keychain
 
 ### Real-Time Communication
 
 ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge\&logo=webrtc\&logoColor=white)
 ![Mediasoup](https://img.shields.io/badge/Mediasoup-222222?style=for-the-badge)
 
+### Native Mobile Features
+
+* Camera
+* Microphone
+* Speaker
+* Screen Sharing
+* Push Notifications
+* Deep Linking
+
 ### Testing
 
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge\&logo=jest\&logoColor=white)
 ![Appium](https://img.shields.io/badge/Appium-662D91?style=for-the-badge\&logo=appium\&logoColor=white)
+
+* Maestro
+
+### Performance & Runtime
+
+* Hermes
 
 ### Build & Release
 
@@ -66,128 +103,194 @@ I enjoy building reliable, maintainable mobile applications and solving real-wor
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge\&logo=gradle\&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)
 
-### Tools
+Also experienced with:
+
+* Firebase Crashlytics
+* Firebase App Distribution
+* TestFlight
+* Google Play Console
+* App Store Connect
+* Apple Developer Console
+* R8 / ProGuard
+
+### Development & Collaboration
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge\&logo=jira\&logoColor=white)
 
----
-
-## 💼 Professional Experience
-
-### Software Associate — React Native Developer
-
-**Ditstek Innovations Pvt. Ltd., Mohali**
-**April 2024 – Present**
-
-* Develop and maintain cross-platform React Native applications for iOS and Android.
-* Integrate REST APIs and state management using Redux Toolkit.
-* Develop real-time communication features using WebRTC.
-* Work with native mobile capabilities.
-* Optimize application performance and resolve production issues.
-* Collaborate with cross-functional teams throughout development, testing, debugging, and release cycles.
-
-### React Native Developer Intern
-
-**Ditstek Innovations Pvt. Ltd., Mohali**
-**June 2023 – March 2024**
-
-* Developed responsive mobile screens and reusable React Native components.
-* Integrated REST APIs and contributed to feature development.
-* Participated in debugging, testing, and code reviews.
-* Worked with senior developers in Agile development sprints.
+* Azure DevOps
+* ClickUp
 
 ---
 
-## 📱 Key Projects & Domains
+## 📱 Professional Project Domains
 
-### 🅿️ Parking Spot Rental & Booking
+I've worked professionally on React Native applications across multiple domains.
 
-**React Native · Redux Toolkit · REST APIs**
+### 🅿️ Parking & Booking
 
-Developed listing, search, booking, role switching, authentication, payment integration, and availability validation.
+Applications involving listing, search, booking, authentication, role switching, payments, and availability validation.
 
 ### 🧠 Mental Health & Wellness
 
-**React Native · TypeScript · REST APIs**
+Applications involving AI-powered wellness features, health analytics, personalization, and community modules.
 
-Developed AI-powered wellness features, health analytics, personalization, and community modules.
+### 🌊 Environmental Reporting
 
-### 🌊 Ocean Wise — Environmental Reporting
+Applications involving dynamic questionnaires, map updates, and mobile testing.
 
-**React Native · Jest**
+### 🎵 Studio & Booking Platforms
 
-Developed dynamic questionnaires, real-time map updates, and unit tests.
+Applications involving booking, attendance, reporting, localization, and reusable mobile components.
 
-### 🎵 Studio Booking Platform
+### 📡 Real-Time Communication
 
-**React Native · Redux Toolkit · i18n**
+Applications involving real-time video/audio communication, screen sharing, WebRTC, Mediasoup, and mobile hardware integration.
 
-Developed booking, attendance, reporting, reusable UI components, and localization features.
-
-### 📡 Eval Pulse — Real-Time Communication
-
-**React Native · WebRTC · Mediasoup**
-
-Developed real-time video/audio calling, screen sharing, and hardware integration.
+> These represent professional experience. Company source code, confidential information, and proprietary assets are not published in this profile.
 
 ---
 
-## 🎯 What I Focus On
+## 🚀 What I Build
+
+### 📱 Cross-Platform Mobile Applications
+
+Building React Native applications for **iOS and Android** with reusable and maintainable components.
+
+### 🔌 API-Driven Applications
+
+Integrating REST APIs and handling application data, authentication, networking, and state management.
+
+### 📡 Real-Time Communication
+
+Working with **WebRTC and Mediasoup** for real-time audio/video communication and related mobile functionality.
+
+### ⚡ Performance & Reliability
+
+Working on application performance, debugging, production issues, and reliable user experiences.
+
+### 🔧 Native Mobile Integration
+
+Working with mobile capabilities such as camera, microphone, speaker, screen sharing, notifications, and deep linking.
+
+### 🚀 Build & Release
+
+Working with Android and iOS development and release tooling including **Gradle, Xcode, Firebase, TestFlight, Google Play Console, and App Store Connect**.
+
+---
+
+## 📂 Featured Repositories
+
+I use GitHub to build, experiment, learn, and share personal development work.
+
+My pinned repositories contain projects that best represent my current development skills and interests.
+
+### What you'll find here
+
+* React Native projects
+* Personal applications
+* Development experiments
+* Learning projects
+* Portfolio source code
+* Technical implementations
+
+> Professional company repositories and proprietary application source code are not published here.
+
+---
+
+## 🌐 Portfolio
+
+### [Visit My Portfolio →](https://vinod830284.github.io/portfolio/)
+
+My portfolio includes:
+
+* Professional profile
+* Technical skills
+* Project domains
+* Development focus
+* Contact information
+
+---
+
+## 📈 Currently Improving
+
+I'm continuously strengthening my skills in:
+
+* Advanced React Native
+* JavaScript fundamentals
+* TypeScript
+* React fundamentals
+* Mobile application architecture
+* Performance optimization
+* State management
+* Native integrations
+* Testing
+* Debugging
+* CI/CD and release workflows
+* Real-time communication
+
+---
+
+## 🎯 Development Approach
+
+I believe good mobile development is about more than simply making an application work.
+
+My general approach is:
 
 ```text
-React Native Development
-        ↓
-iOS & Android
-        ↓
-API Integration
-        ↓
-State Management
-        ↓
-Native Mobile Features
-        ↓
-Performance & Debugging
-        ↓
-Real-Time Communication
+Understand
+    ↓
+Plan
+    ↓
+Build
+    ↓
+Test
+    ↓
+Debug
+    ↓
+Optimize
+    ↓
+Release
 ```
 
-I focus on building applications that are **maintainable, responsive, reliable, and practical for real-world users**.
+I focus on writing code that is:
+
+* Maintainable
+* Reusable
+* Performant
+* Reliable
+* Easy to understand
 
 ---
 
-## 📊 GitHub
+## 📫 Connect With Me
 
-I use GitHub to build, experiment, learn, and share projects related to mobile application development.
+### Portfolio
 
-> Quality and consistency matter more to me than simply increasing the number of repositories.
+[vinod830284.github.io/portfolio](https://vinod830284.github.io/portfolio/)
 
----
+### GitHub
 
-## 🌐 Connect With Me
+[github.com/vinod830284](https://github.com/vinod830284)
 
-**Portfolio:**
-https://vinod830284.github.io/portfolio/
+### Email
 
-**Email:**
-[vinodkumar830284@gmail.com](mailto:vinodkumar830284@gmail.com)
+**[vinodkumar830284@gmail.com](mailto:vinodkumar830284@gmail.com)**
 
-**GitHub:**
-https://github.com/vinod830284
+### LinkedIn
 
-**LinkedIn:**
-*Add your actual LinkedIn URL here*
+**Add your actual LinkedIn URL here**
 
 ---
 
 ## 📄 Resume
 
-Interested in working together?
+**[Download My Resume](./Vinod_Kumar_React_Native_Developer_Resume.pdf)**
 
-**[View / Download My Resume](./Vinod_Kumar_React_Native_Developer_Resume.pdf)**
+> Add the resume PDF to this repository before enabling this link.
 
 ---
 
-### ⭐ Thanks for visiting my profile!
+### Thanks for visiting my profile! 👋
 
-If you're interested in **React Native, mobile development, real-time communication, or building production-ready applications**, feel free to connect with me.
-
+If you're interested in **React Native, mobile application development, real-time communication, or building production-ready applications**, feel free to connect.
