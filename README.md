@@ -198,20 +198,6 @@ My pinned repositories contain projects that best represent my current developme
 
 ---
 
-## 🌐 Portfolio
-
-### [Visit My Portfolio →](https://vinod830284.github.io/portfolio/)
-
-My portfolio includes:
-
-* Professional profile
-* Technical skills
-* Project domains
-* Development focus
-* Contact information
-
----
-
 ## 📈 Currently Improving
 
 I'm continuously strengthening my skills in:
@@ -231,38 +217,6 @@ I'm continuously strengthening my skills in:
 
 ---
 
-## 🎯 Development Approach
-
-I believe good mobile development is about more than simply making an application work.
-
-My general approach is:
-
-```text
-Understand
-    ↓
-Plan
-    ↓
-Build
-    ↓
-Test
-    ↓
-Debug
-    ↓
-Optimize
-    ↓
-Release
-```
-
-I focus on writing code that is:
-
-* Maintainable
-* Reusable
-* Performant
-* Reliable
-* Easy to understand
-
----
-
 ## 📫 Connect With Me
 
 ### Portfolio
@@ -275,19 +229,11 @@ I focus on writing code that is:
 
 ### Email
 
-**[vinodkumar830284@gmail.com](mailto:vinodkumar830284@gmail.com)**
+[vinodkumar830284@gmail.com](mailto:vinodkumar830284@gmail.com)**
 
 ### LinkedIn
 
-**[linkedin.com/in/vinodkumar830284](https://www.linkedin.com/in/vinodkumar830284/)**
-
----
-
-## 📄 Resume
-
-**[Download My Resume](./Vinod_Kumar_React_Native_Developer_Resume.pdf)**
-
-> Add the resume PDF to this repository before enabling this link.
+[linkedin.com/in/vinodkumar830284](https://www.linkedin.com/in/vinodkumar830284/)**
 
 ---
 
