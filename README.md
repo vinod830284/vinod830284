@@ -198,25 +198,6 @@ My pinned repositories contain projects that best represent my current developme
 
 ---
 
-## 📈 Currently Improving
-
-I'm continuously strengthening my skills in:
-
-* Advanced React Native
-* JavaScript fundamentals
-* TypeScript
-* React fundamentals
-* Mobile application architecture
-* Performance optimization
-* State management
-* Native integrations
-* Testing
-* Debugging
-* CI/CD and release workflows
-* Real-time communication
-
----
-
 ## 📫 Connect With Me
 
 ### Portfolio
