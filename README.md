@@ -229,11 +229,11 @@ I'm continuously strengthening my skills in:
 
 ### Email
 
-[vinodkumar830284@gmail.com](mailto:vinodkumar830284@gmail.com)**
+[vinodkumar830284@gmail.com](mailto:vinodkumar830284@gmail.com)
 
 ### LinkedIn
 
-[linkedin.com/in/vinodkumar830284](https://www.linkedin.com/in/vinodkumar830284/)**
+[linkedin.com/in/vinodkumar830284](https://www.linkedin.com/in/vinodkumar830284/)
 
 ---
 
