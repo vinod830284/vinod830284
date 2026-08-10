@@ -279,7 +279,7 @@ I focus on writing code that is:
 
 ### LinkedIn
 
-**Add your actual LinkedIn URL here**
+**[linkedin.com/in/vinodkumar830284](www.linkedin.com/in/vinodkumar830284)**
 
 ---
 
